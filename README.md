@@ -5,7 +5,7 @@
     alt="Trajectories of Gravity — physics equations and galaxy illustration"
   />
 </div>  
-
+ 
 <br/>
 
 <div align="center">
